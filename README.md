@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Andrii 👋
 
-<!--
-**andrii-backend/andrii-backend** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Python Backend / Automation Developer.
 
-Here are some ideas to get you started:
+### What I do
+- Build backend services in Python
+- Integrate with external APIs
+- Normalize and validate data
+- Create monitoring & alerting systems
+- Deploy long-running services on VPS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current focus
+- Python backend development
+- Automation & monitoring
+- API-based systems
+
+📌 Pinned project: Market Monitoring & Telegram Alerts (Python)
